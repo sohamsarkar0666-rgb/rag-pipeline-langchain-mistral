@@ -1,0 +1,68 @@
+📄 “Meek Models Shall Inherit the Earth” (2025)
+🧠 Core idea (in one line)
+
+Making AI models bigger gives smaller and smaller improvements, and eventually the gains almost stop.
+
+🔍 What the researchers did
+Compared small vs large language models
+Tested them across many tasks (reasoning, knowledge, etc.)
+Measured how much improvement comes from:
+more parameters (bigger models)
+more compute
+📊 Key findings
+1. 📉 Diminishing returns
+Early scaling → big improvements
+Later scaling → tiny improvements
+
+👉 Example idea:
+
+Going from small → medium model = big jump
+Medium → huge model = barely noticeable gain
+2. ⚖️ Small models catch up
+With good training, smaller models perform almost like large ones
+The gap between them shrinks over time
+
+👉 Meaning:
+
+Size is not the main driver of intelligence anymore
+
+3. 💸 Efficiency problem
+Bigger models cost:
+way more money 💰
+way more energy ⚡
+But give very little extra performance
+
+👉 So scaling becomes:
+
+economically inefficient
+
+4. 🧱 Implicit “plateau”
+
+The paper suggests:
+
+There’s a practical ceiling
+Beyond a point, scaling alone won’t give major breakthroughs
+🚨 What it does NOT say
+❌ It does NOT prove AI can’t reach human intelligence
+❌ It does NOT say progress will stop
+
+👉 It says:
+
+“Scaling alone is not enough anymore.”
+
+🧩 Simple analogy
+
+Think of it like studying:
+
+First 2 hours → you learn a lot
+Next 5 hours → small improvement
+After 12 hours → almost nothing sticks
+
+👉 That’s what’s happening with AI scaling
+
+⭐ Why this paper matters
+Challenges the idea: “just make models bigger”
+Pushes research toward:
+better architectures
+reasoning systems
+memory & planning
